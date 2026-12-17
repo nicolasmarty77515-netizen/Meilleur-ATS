@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { SITE_URL, PROFILE_SLUGS, isIndexable } from '@/lib/constants';
 import { getProductSlugs, getGuideSlugs, getComparativeSlugs } from '@/lib/mdx';
+import { RECENSEMENT_FICHES_INDEXABLE, getRecensementSlugs } from '@/lib/recensement';
 
 const LOCALES = ['fr', 'en'] as const;
 
@@ -42,6 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   addPage('/questionnaire', { freq: 'monthly', priority: 0.8 });
   addPage('/glossaire', { freq: 'monthly', priority: 0.6 });
   addPage('/etudes', { freq: 'monthly', priority: 0.6 });
+  addPage('/marche-ats', { freq: 'weekly', priority: 0.8 });
   addPage('/changelog', { freq: 'weekly', priority: 0.5 });
   addPage('/accompagnement', { freq: 'monthly', priority: 0.6 });
   addPage('/editeurs', { freq: 'monthly', priority: 0.5 });
@@ -72,6 +74,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const slug of getComparativeSlugs()) {
     if (!isIndexable('versus', slug)) continue;
     addPage(`/comparatif/${slug}`, { freq: 'monthly', priority: 0.7 });
+  }
+
+  // Fiches légères du recensement (noindex tant que RECENSEMENT_FICHES_INDEXABLE = false)
+  if (RECENSEMENT_FICHES_INDEXABLE) {
+    for (const slug of getRecensementSlugs()) {
+      addPage(`/marche-ats/${slug}`, { freq: 'monthly', priority: 0.4 });
+    }
   }
 
   return entries;

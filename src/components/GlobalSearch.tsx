@@ -88,6 +88,14 @@ export default function GlobalSearch() {
       url: '/etudes',
       extra: 'statistiques chiffres études marché données',
     },
+    // Observatoire
+    {
+      type: 'guide' as const,
+      title: 'Observatoire du marché des ATS',
+      description: "Nombre d'ATS en France, dans les pays anglophones et dans le monde, mois par mois depuis 2020.",
+      url: '/marche-ats',
+      extra: 'observatoire marché nombre ats pays histogramme évolution recensement',
+    },
     // Changelog
     {
       type: 'guide' as const,

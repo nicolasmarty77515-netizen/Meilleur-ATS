@@ -4,6 +4,8 @@ import { COUNTRY_CODES } from '@/lib/constants';
 interface CountryFlagProps {
   country: string;
   size?: 'sm' | 'md' | 'lg';
+  /** Code ISO 3166-1 alpha-2 ; prioritaire sur le nom du pays. */
+  code?: string;
 }
 
 const SIZES = {
@@ -12,8 +14,8 @@ const SIZES = {
   lg: { w: 24, h: 18 },
 };
 
-export default function CountryFlag({ country, size = 'md' }: CountryFlagProps) {
-  const code = COUNTRY_CODES[country];
+export default function CountryFlag({ country, size = 'md', code: isoCode }: CountryFlagProps) {
+  const code = isoCode ? isoCode.toLowerCase() : COUNTRY_CODES[country];
   const dim = SIZES[size];
 
   if (!code) {

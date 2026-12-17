@@ -161,6 +161,13 @@ export default async function EtudesPage({ params }: PageProps) {
           <p className="mt-4 text-lg text-gray-600">
             {dict.stats.pageDescription}
           </p>
+          <p className="mt-4">
+            <Link href="/marche-ats" className="font-semibold text-blue-700 hover:text-blue-800">
+              {locale === 'en'
+                ? 'ATS market observatory: number of ATS by country, month by month →'
+                : "Observatoire du marché : le nombre d'ATS par pays, mois par mois →"}
+            </Link>
+          </p>
 
           {/* Our database stats */}
           <div className="mt-10 rounded-2xl bg-gradient-to-r from-blue-600 to-blue-800 p-8 text-white">

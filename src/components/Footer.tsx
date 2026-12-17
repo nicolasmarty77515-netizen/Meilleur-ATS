@@ -87,6 +87,7 @@ export default function Footer({ locale = 'fr' }: FooterProps) {
               <li><Link href="/guides" className="text-gray-600 hover:text-blue-700">{t.guides}</Link></li>
               <li><Link href="/glossaire" className="text-gray-600 hover:text-blue-700">{t.glossary}</Link></li>
               <li><Link href="/etudes" className="text-gray-600 hover:text-blue-700">{t.stats}</Link></li>
+              <li><Link href="/marche-ats" className="text-gray-600 hover:text-blue-700">{locale === 'en' ? 'ATS market observatory' : 'Observatoire du marché'}</Link></li>
               <li><Link href="/changelog" className="text-gray-600 hover:text-blue-700">{t.changelog}</Link></li>
             </ul>
           </nav>
