@@ -580,7 +580,7 @@
     "addedAt": "2026-12-17"
   },
   {
-    "slug": "bizneo-ats",
+    "slug": "bizneo",
     "name": "Bizneo ATS",
     "website": "https://www.bizneo.com",
     "country": "ES",
@@ -614,24 +614,6 @@
       "https://www.capterra.ie/software/220170/octo-ats"
     ],
     "notes": "Rachat en 2023-11.",
-    "addedAt": "2026-12-17"
-  },
-  {
-    "slug": "bob-hiring-hibob",
-    "name": "Bob Hiring (HiBob)",
-    "website": "https://www.hibob.com",
-    "country": "IL",
-    "launch": "2024-04",
-    "status": "active",
-    "endDate": null,
-    "acquiredBy": null,
-    "segment": "hris-suite",
-    "description": "Module ATS de la plateforme RH HiBob, relié à la planification des effectifs.",
-    "sources": [
-      "https://www.hibob.com/news/hibob-introduces-an-integrated-applicant-tracking-system-for-strategic-hiring/",
-      "https://hr-brew.com/stories/2024/04/18/technically-hr-people-management-platform-hibob-launches-new-ats-product"
-    ],
-    "notes": "Date = lancement du module (16 avril 2024), pas de la société. Siège HiBob : Israël (également très présent au Royaume-Uni et aux États-Unis).",
     "addedAt": "2026-12-17"
   },
   {
@@ -670,7 +652,7 @@
     "addedAt": "2026-12-17"
   },
   {
-    "slug": "boond-boondmanager",
+    "slug": "boondmanager",
     "name": "Boond (BoondManager)",
     "website": "https://www.boondmanager.com",
     "country": "FR",
@@ -2158,6 +2140,24 @@
     "addedAt": "2026-12-17"
   },
   {
+    "slug": "hibob",
+    "name": "Bob Hiring (HiBob)",
+    "website": "https://www.hibob.com",
+    "country": "IL",
+    "launch": "2024-04",
+    "status": "active",
+    "endDate": null,
+    "acquiredBy": null,
+    "segment": "hris-suite",
+    "description": "Module ATS de la plateforme RH HiBob, relié à la planification des effectifs.",
+    "sources": [
+      "https://www.hibob.com/news/hibob-introduces-an-integrated-applicant-tracking-system-for-strategic-hiring/",
+      "https://hr-brew.com/stories/2024/04/18/technically-hr-people-management-platform-hibob-launches-new-ats-product"
+    ],
+    "notes": "Date = lancement du module (16 avril 2024), pas de la société. Siège HiBob : Israël (également très présent au Royaume-Uni et aux États-Unis).",
+    "addedAt": "2026-12-17"
+  },
+  {
     "slug": "hire-by-google",
     "name": "Hire by Google",
     "website": null,
@@ -3487,7 +3487,7 @@
     "addedAt": "2026-12-17"
   },
   {
-    "slug": "kelio-bodet-software",
+    "slug": "kelio",
     "name": "Kelio (Bodet Software)",
     "website": "https://www.kelio.com",
     "country": "FR",

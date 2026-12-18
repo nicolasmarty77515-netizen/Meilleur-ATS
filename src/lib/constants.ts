@@ -290,6 +290,8 @@ export const COUNTRY_CODES: Record<string, string> = {
   Croatie: 'hr',
   Luxembourg: 'lu',
   Australie: 'au',
+  Israel: 'il',
+  Israël: 'il',
 };
 
 export const RATING_SOURCES = [
